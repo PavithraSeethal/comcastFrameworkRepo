@@ -8,5 +8,5 @@
       <class name="com.comcast.crm.orgtest.CreateOrganizatonTest"/>
       <class name="com.comcast.crm.salesordertest.CreateSalesOrderTest"/>
     </classes>
-  </test> <!-- Test -->
-</suite> <!-- Suite -->
+  </test> 
+</suite> 
