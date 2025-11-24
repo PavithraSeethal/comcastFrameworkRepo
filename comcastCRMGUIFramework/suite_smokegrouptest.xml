@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+<groups>
+  <run>
+    <include name="Smoke"></include>   
+  </run>
+</groups>
+  <test thread-count="5" name="Test">
+    <classes>
+     <class name="com.comcast.crm.contacttest.CreateContactTest"/>
+      <class name="com.comcast.crm.producttest.CreateProductTest"/>
+      <class name="com.comcast.crm.orgtest.CreateOrganizatonTest"/>
+      <class name="com.comcast.crm.salesordertest.CreateSalesOrderTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

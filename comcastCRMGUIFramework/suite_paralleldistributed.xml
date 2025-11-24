@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="tests" name="Suite">
+	<test name="Test1">
+		<classes>
+			<class name="com.comcast.crm.contacttest.CreateContactTest" />
+		</classes>
+	</test>
+	<test name="Test2">
+
+		<classes>
+			<class name="com.comcast.crm.producttest.CreateProductTest" />
+		</classes>
+	</test>
+	<test name="Test3">
+		<classes>
+			<class name="com.comcast.crm.orgtest.CreateOrganizatonTest" />
+		</classes>
+	</test>
+	<test name="Test4">
+		<classes>
+			<class name="com.comcast.crm.salesordertest.CreateSalesOrderTest" />
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
